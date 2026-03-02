@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mở ứng dụng Curaden</title>
+    <meta name="description" content="Đang được chuyển hướng đến ứng dụng Curaden để đặt lại mật khẩu của bạn.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="glass-card">
+            <div class="spinner-container" id="spinner-container">
+                <div class="spinner"></div>
+            </div>
+            
+            <h1 id="status-title">Đang kết nối...</h1>
+            <p id="status-message">Vui lòng đợi một lát, chúng tôi đang đưa bạn trở lại ứng dụng để quá trình đặt lại mật khẩu có thể tiếp tục.</p>
+            
+            <div class="fallback-action" id="fallback-action">
+                <p>Nếu ứng dụng không tự động mở, hãy nhấn nút dưới đây:</p>
+                <a href="#" id="fallback-btn" class="btn">Mở ứng dụng thủ công</a>
+            </div>
+        </div>
+        
+        <!-- Decorative Background Elements -->
+        <div class="blobs">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
